@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #ffb6c1;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.banner {
+    position: relative;
+    height: 500px;
+    background-image: url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.2));
+}
+
+.banner-conteudo {
+    position: relative;
+    color: white;
+    text-align: center;
+    max-width: 600px;
+}
+
+.banner-conteudo h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.banner-conteudo p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn-banner {
+    background-color: #ff4f8b;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-banner:hover {
+    background-color: #e43d76;
+}
+
+/* Produtos */
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #ff69b4;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Carrinho */
+.carrinho {
+    padding: 40px;
+}
+
+/* Login */
+.login {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 50px auto;
+    gap: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
